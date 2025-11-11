@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>  
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+	<!--groups-->
+		<!--run-->
+			<!--include name="Sanity"></include-->
+			<!--include name="DataDriven"></include-->             
+		    <!--include name="Master"></include-->
+			<!-- <exclude name="Sanity"></exclude>-->
+		<!--/run-->
+	    <!--/groups-->
+	
+	<!--listeners-->
+		<!--listener class-name="ExtendsReport.ExtendsReports"/-->
+	<!--/listeners-->
+	
+  <test thread-count="5" name="Test">
+	
+	<parameter name="os" value="Windows"/>
+	<parameter name="browser" value="chrome"/>   
+	
+    <classes>
+		
+		
+      <!--class name="testCases.AboutTest"/-->             <!-- done-->
+      <!--class name="testCases.BookTestRideTest"/-->            <!--done-->
+      <!--class name="testCases.NewTestrideTest"/-->        <!--done-->
+      <!--class name="testCases.CareersTest"/-->            <!--done-->
+      <!--class name="testCases.ConfigureTest"/-->
+      <!--class name="testCases.ContactTest"/-->            <!--progress-->
+      <!--class name="testCases.EnquiryTest"/-->            <!--done-->             
+      <class name="testCases.FaqsTest"/>               <!--done-->
+      <!--class name="testCases.HomeTest"/-->               <!--done(f77)-->
+      <!--class name="testCases.LimitedEditionTest"/-->          <!--done-->
+      <!--class name="testCases.LocateUsTest"/-->           <!--done-->
+      <!--class name="testCases.NewLocationTest"/-->        <!--progress-->
+      <!--class name="testCases.RetailTest"/-->             <!--progress-->
+      <!--class name="testCases.PressTest"/-->              <!--done-->
+      <!--class name="testCases.SignInTest"/-->             <!--done-->
+      <!--class name="testCases.DeliveryDetailsTest"/-->    <!--done-->
+      <!--class name="testCases.SmarttechTest"/-->          <!--done-->
+      <!--class name="testCases.SquadronTest"/-->           <!--done-->
+      <!--class name="testCases.UvRacingTest"/-->           <!--done-->
+      <!--class name="testCases.F99enquiryTest"/-->         <!--done-->
+      <!--class name="testCases.FooterLinksTest"/-->        <!--done-->
+      <!--class name="testCases.HeaderLinksTest"/-->        <!--done-->        
+      <!--class name="testCases.HomeMainPageTest"/-->       <!-- done(home)-->
+      <!--class name="testCases.RedirectionCheck"/-->       <!--done--> 
+     
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+ <!-- optional browser -->

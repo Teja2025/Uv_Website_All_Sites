@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <parameter name="os" value="Windows"/>
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="testCases.FaqsTest">
+        <methods>
+          <include name="Home_Maintenance"/>
+          <include name="Warranty"/>
+          <include name="setup"/>
+          <include name="Accessories"/>
+          <include name="Battery"/>
+          <include name="Toll_Free_Number2"/>
+          <include name="Toll_Free_Number1"/>
+          <include name="Public_Charging"/>
+          <include name="Free_Service"/>
+          <include name="General_Youtube_Video1"/>
+          <include name="General_Youtube_Video2"/>
+          <include name="Service_Frequency"/>
+          <include name="Testride_Testride"/>
+          <include name="Customer_Care_Number"/>
+          <include name="Range"/>
+          <include name="Booking"/>
+          <include name="Rsa"/>
+          <include name="Finance"/>
+          <include name="Charging"/>
+          <include name="Purchase"/>
+          <include name="Service_Scheduling"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- testCases.FaqsTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
